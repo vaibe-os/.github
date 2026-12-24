@@ -2,7 +2,7 @@
 
 **An open-source operating system for working with AI.** You decide what matters and which results to accept. Your agent follows shared rules, carries out tasks and checks the work. Projects, decisions and results live in ordinary files you control.
 
-[Explore vAIbe-OS](https://vaibe-os.github.io/) · [По-русски](https://vaibe-os.github.io/ru/) · [Install the CLI](https://github.com/vaibe-os/cli#install-the-cli)
+[Explore vAIbe-OS](https://os.vaibe.studio/) · [По-русски](https://os.vaibe.studio/ru/) · [Install the CLI](https://github.com/vaibe-os/cli#install-the-cli)
 
 ## On your own
 
