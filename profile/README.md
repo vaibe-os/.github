@@ -8,13 +8,13 @@
 
 Plan a 20-minute workshop. Reserve five minutes for questions and save the agenda in your project. In a new chat, ask for a 15-minute version. Did the agent keep the full five minutes for questions? Open both versions and check. You can edit the rule, switch editors or continue by hand using the same folder.
 
-[Create your first instance and try the workshop](https://github.com/vaibe-os/cli#try-a-personal-task) with the stable v0.1.0 release.
+[Create your first instance and try the workshop](https://github.com/vaibe-os/cli#try-a-personal-task) with the stable v0.2.0 release.
 
 ## With your team
 
 Support asks Engineering about a missing payment in R-104. A consultant's comment puts the last sync at 10:12, before payment. Engineering replies with that evidence and a next step, checking the following sync. Support can review the linked answer without guessing a cause or promising a date.
 
-Start with two GitLab projects and decide who should see the exchange. Enrolled members on both sides can read the thread. The projects keep their own files. The server and device commands require matching development builds from `main`.
+Start with two GitLab projects and decide who should see the exchange. Enrolled members on both sides can read the thread. The projects keep their own files. Use the stable v0.2.0 release of the CLI, server and packages.
 
 [Connect a teammate and test a reply](https://github.com/vaibe-os/cli#try-a-team-handoff) · [Server setup](https://github.com/vaibe-os/cli/blob/main/docs/network.md)
 
